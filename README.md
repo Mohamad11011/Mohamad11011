@@ -1,106 +1,200 @@
-# 👋 Hi, I'm **Mohamad Hassan**
-### 👨‍💻 Full Stack Software Developer | 4+ Years of Experience
+ <div align="center">
 
-A results-driven full stack developer focused on building scalable, high-performance, and AI-enhanced web applications using .NET Core, Next.js, React, TypeScript, and Tailwind CSS / SCSS. I specialize in translating high-fidelity Figma designs into maintainable code with a strong emphasis on user experience, performance, and SEO.
+# Mohamad Hassan
 
-🎯 Experienced in microservices architecture, Docker-based deployments, CI/CD workflows (GitLab/GitHub), and cloud platforms like AWS and Google Cloud. Skilled in integrating AI-driven workflows, media automation, and smart content generation to enhance both developer productivity and user experience.
+### Software Engineer | AI Automation Engineer | Full Stack Developer
 
-💡 Adept at client communication, cross-team collaboration, and delivering modern solutions that balance aesthetics, functionality, and scalability — from dashboards and newsrooms to full-scale media platforms. Experienced in managing monorepos and modular architectures for team efficiency and long-term maintainability.
+**Building scalable software · Integrating AI into production · Automating workflows**
 
-
----
-
-## 🚀 About Me
-
-- 🔭 **Currently Working On:**  
-  Scaling front-end architectures and refining UI/UX for web platforms using **Next.js**, **TypeScript**, and **Tailwind CSS**.
-
-- 🌱 **Always Exploring:**  
-  I keep up with the latest front-end tech stacks, modern development workflows, and newly released **AI integrations and productivity helpers**.
-
-- ⚡ **Fun Fact:**  
-  I love turning sleek **Figma** designs into responsive, real-world user interfaces that work flawlessly across devices.
-
----
-
-## 🌐 Let's Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/mohamadhassan6798/)  
-- 👤 [Portfolio](https://mohamadhassan.com)
-- 📬 [Email](mohamadhassan1101@gmail.com)
-
----
-
-## 🛠️ Tech Stack
-
-### 🧠 **Core & Frameworks**
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  ![C#](https://img.shields.io/badge/csharp-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)  ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)  ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)  
-
-### 🎨 **UI / UX & Styling**
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)  ![Css](https://img.shields.io/badge/CSS-639?logo=css&style=for-the-badge&logoColor=white&color=red)  ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)  ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)  ![Shadcn](https://img.shields.io/badge/shadcn%2Fui-000?logo=shadcnui&logoColor=fff&style=for-the-badge&logo=mui&logoColor=white)  ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-## 🚀 SEO & Performance Tools
-
-<img src="https://img.shields.io/badge/PageSpeed%20Insights-4285F4?logo=pagespeedinsights&logoColor=fff&style=for-the-badge" alt="PageSpeed Insights Badge"> <img src="https://img.shields.io/badge/Google%20Analytics-E37400?logo=googleanalytics&logoColor=fff&style=for-the-badge" alt="Google Analytics Badge"> <img src="https://img.shields.io/badge/Google%20Search%20Console-34A853?logo=google&logoColor=fff&style=for-the-badge" alt="Google Search Console Badge"> <img src="https://img.shields.io/badge/SEO%20Optimization-0A66C2?logo=searchengineland&logoColor=fff&style=for-the-badge" alt="SEO Optimization Badge"> <img src="https://img.shields.io/badge/Structured%20Data%20Schema.org-FF9800?logo=scheme&logoColor=fff&style=for-the-badge" alt="Structured Data Badge"> <img src="https://img.shields.io/badge/Sitemap%20Generator-FF5722?logo=sitemap&logoColor=fff&style=for-the-badge" alt="Sitemap Generator Badge">
-
-### 🤖 **AI Agentic Integration**
-![Cursor Badge](https://img.shields.io/badge/Cursor-FF6F61?style=for-the-badge&logo=cursor&logoColor=white)
-![Claude Badge](https://img.shields.io/badge/Claude-1B1F23?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP Badge](https://img.shields.io/badge/MCP-4B8BBE?style=for-the-badge&logo=ai&logoColor=white)
-
-### 🔧 **Build & Tooling**
-![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)  ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black)  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)  ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)  ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)  ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220)  
-
-### 🔌 **Backend / CMS / API**
-![Node.js Badge](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=fff)  ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white)  ![REST API](https://img.shields.io/badge/REST-API-blue?style=for-the-badge&labelColor=white&logoColor=green)
-
-
-### 📋 **Project Management & Communication**
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)  ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)  ![Google Meet](https://img.shields.io/badge/Google%20Meet-34A853?style=for-the-badge&logo=google-meet&logoColor=white) ![Slack](https://img.shields.io/badge/Slack-4A154B?logo=slack&style=for-the-badge&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-
-<div class="row">
- 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mohamad11011&border_radius=5&theme=tokyonight&fire=EBC440" />
-<br/>
-<img align="center" style="margin:1rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamad11011&theme=tokyonight&layout=compact" />
+<p>
+  <a href="https://www.linkedin.com/in/mohamadhassan6798/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://mohamadhassan.com">
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=flat-square&logo=vercel&logoColor=white" />
+  </a>
+  <a href="mailto:mohamadhassan1101@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## 📜 Certifications
+## 👨‍💻 About Me
 
-### 🧠 Google UX Design Certification  
+I'm a Software Engineer specializing in full-stack development, AI automation, and intelligent software integrations.
 
-📐 Proudly **Google-certified in UI/UX Design**, with a strong foundation in visual hierarchy, interaction design, and usability best practices. [🎓 View Certification](https://www.credly.com/badges/4f7cac4a-62de-4a2d-8d9b-dea164a3775a/public_url) 
- 
-[![Google UX Design Certification](https://github.com/user-attachments/assets/046fd0a4-dc60-4e49-b3fd-021df1e6ad5f)](https://www.credly.com/badges/4f7cac4a-62de-4a2d-8d9b-dea164a3775a/public_url)
+Currently working as an **AI Automation Engineer at Aspire Software**, focusing on building practical software solutions, integrating AI capabilities into production systems, and automating business workflows.
 
+My experience combines backend engineering, modern frontend development, cloud infrastructure, and emerging AI technologies. I enjoy transforming complex requirements into scalable, maintainable, and production-ready applications.
 
----
+**Areas of Focus**
 
-## 🗣️ Languages
-
-- **Arabic:** Native  
-- **English:** Fluent
-
----
-
-
-
-## 💡 Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- ⚙️ Full-stack software engineering and API development.
+- 🤖 Integrating AI and LLM capabilities into production applications.
+- 🔗 Building AI agents, MCP integrations, and intelligent automation workflows.
+- ☁️ Cloud-native applications, infrastructure, and deployment pipelines.
+- 🚀 Improving engineering productivity through automation and AI-assisted development.
 
 ---
 
+## 🧠 AI Engineering & Automation
 
+Building beyond AI experimentation — integrating intelligent capabilities into real-world applications, production systems, and business workflows.
 
-<!---
-Mohamad11011/Mohamad11011 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### AI Platforms & Ecosystems
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anthropic_Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
+
+### AI Development & Automation Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-1B1F23?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-5865F2?style=for-the-badge" />
+</p>
+
+### Engineering & Practical Applications
+
+- **Production AI Integration:** Embedding LLMs and AI-powered capabilities into existing applications and software ecosystems.
+- **Intelligent Applications:** Developing AI-powered assistants, chatbots, and business applications.
+- **AI Agents & Orchestration:** Building agents with tool calling, contextual reasoning, and external system integrations.
+- **MCP Development:** Implementing Model Context Protocol servers, clients, and integrations.
+- **Workflow Automation:** Automating repetitive business processes and connecting platforms through APIs and event-driven workflows.
+- **System Integrations:** Connecting AI models with databases, APIs, enterprise software, and third-party services.
+- **Developer Productivity:** Leveraging AI for software development, testing, debugging, code reviews, and engineering workflows.
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Languages & Frameworks
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" />
+</p>
+
+### 🗄️ Backend, Databases & APIs
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" />
+  <img src="https://img.shields.io/badge/Strapi-4945FF?style=flat-square&logo=strapi&logoColor=white" />
+</p>
+
+### ☁️ Cloud, DevOps & Infrastructure
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white" />
+</p>
+
+### 🎨 Frontend, UI/UX & Styling
+
+<p>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" />
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn/ui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+</p>
+
+### 🔧 Development & Collaboration
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" />
+  <img src="https://img.shields.io/badge/Slack-4A154B?style=flat-square&logo=slack&logoColor=white" />
+</p>
+
+---
+
+## 🎓 Certifications & Professional Development
+
+### 🤖 AI & Developer Technologies
+
+<p align="left">
+  <img src="./claude.png" width="20" align="center" alt="Anthropic Claude" /> 
+<img src="./claude-cer.png" width="20" align="center" alt="Anthropic Claude" /> 
+  
+**Claude Code in Action**  —[Verify Credential](https://academy.claude.com/verify/572a139dae6c6bd24dd7a47af6e68289)
+</p>
+
+<p align="left">
+  <img src="./google-gemini.png" width="25" align="center" alt="Google Gemini" />
+
+  <sub>Gemini & AI Technologies</sub>
+</p>
+
+### 🌐 Google Professional Certificates
+
+- **Google UX Design Professional Certificate** — [Verify Credential](https://www.credly.com/badges/4f7cac4a-62de-4a2d-8d9b-dea164a3775a/public_url)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mohamad11011&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamad11011&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br />
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=mohamad11011&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌍 Languages
+
+| Language | Proficiency |
+|:---------|:------------|
+| Arabic | Native |
+| English | Fluent |
+
+---
+
+<div align="center">
+
+### 💬 Let's Build Something Great
+
+*Always exploring, learning, and building what's next.*
+
+<p>
+  <a href="https://www.linkedin.com/in/mohamadhassan6798/">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://mohamadhassan.com">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+</p>
+
+</div>
