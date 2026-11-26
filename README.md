@@ -140,7 +140,7 @@ Building beyond AI experimentation — integrating intelligent capabilities into
 
 <p align="left">
   <img src="./claude.png" width="20" align="center" alt="Anthropic Claude" /> 
-<img src="./claude-cer.png" width="20" align="center" alt="Anthropic Claude" /> 
+<img src="./anthropic-cer.png" width="280" align="center" alt="Anthropic Claude" /> 
   
 **Claude Code in Action**  —[Verify Credential](https://academy.claude.com/verify/572a139dae6c6bd24dd7a47af6e68289)
 </p>
